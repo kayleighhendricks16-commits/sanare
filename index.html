@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Sanare Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700;900&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Floating Dineplan Button -->
+  <a href="https://www.dineplan.com/restaurants/sanare-restaurant" target="_blank" class="float-dineplan">
+    <i class="fas fa-calendar-check"></i><span>BOOK</span>
+  </a>
+
+  <header class="site-header">
+    <div class="container header-flex">
+      <div class="logo-placeholder">S</div>
+      <nav class="desktop-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="menu.html">MENU</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburgerBtn">☰</button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div id="mobileMenuOverlay" class="mobile-overlay">
+    <div class="mobile-menu-container">
+      <button class="close-menu" id="closeMenuBtn">✕</button>
+      <ul class="mobile-nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="menu.html">MENU</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+        <li><a href="https://www.dineplan.com/restaurants/sanare-restaurant" target="_blank" class="mobile-book-btn">BOOK A TABLE</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <h1>Crafting <span class="gold">Culinary</span> Bliss</h1>
+        <p class="hero-text">
+          At Sanare Restaurant, we pride ourselves on delivering a culinary experience that transcends food to create unforgettable memories. Our chefs are dedicated to crafting dishes that blend flavors, textures, and creativity to offer a unique and refined dining experience for every guest. From the moment you step in, be prepared to embark on a gastronomic journey that will awaken your taste buds and leave you craving for more.
+        </p>
+        <div class="hero-btn">
+          <a href="https://www.dineplan.com/restaurants/sanare-restaurant" target="_blank" class="btn btn-gold">RESERVE YOUR TABLE</a>
+        </div>
+        <div class="gold-divider"></div>
+      </div>
+    </section>
+
+    <!-- Signature Dishes -->
+    <section class="signature">
+      <div class="container">
+        <div class="section-header">
+          <h2>Signature <span class="gold">Creations</span></h2>
+          <p class="section-sub">A taste of our exquisite offerings</p>
+        </div>
+        <div class="dish-grid">
+          <div class="dish-card">
+            <div class="dish-img"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&h=300&fit=crop" alt="Grilled Sirloin Steak"></div>
+            <h3>Grilled Sirloin Steak</h3>
+            <p class="dish-price">R295</p>
+            <p>200g sirloin, grilled to perfection, served with BBQ sauce and crispy fries.</p>
+            <span class="dish-tag">gourmet</span>
+          </div>
+          <div class="dish-card">
+            <div class="dish-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop" alt="Pork Ribs"></div>
+            <h3>Pork Ribs (500g)</h3>
+            <p class="dish-price">R295</p>
+            <p>Slow-cooked pork ribs, basted in BBQ sauce, served with fries and onion rings.</p>
+            <span class="dish-tag">signature</span>
+          </div>
+          <div class="dish-card">
+            <div class="dish-img"><img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&h=300&fit=crop" alt="Prawn Pasta"></div>
+            <h3>Prawn Pasta</h3>
+            <p class="dish-price">R250</p>
+            <p>Prawns, garlic, Napoli sauce, rocket and parmesan shavings over pasta.</p>
+            <span class="dish-tag">chef's selection</span>
+          </div>
+        </div>
+        <div class="full-menu-btn-container">
+          <a href="menu.html" class="btn btn-outline btn-large">VIEW FULL MENU <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking">
+      <div class="container">
+        <div class="booking-card">
+          <h2>Secure your <span class="gold">table</span></h2>
+          <p>Intimate dining with limited seating. Reservations recommended.</p>
+          <a href="https://www.dineplan.com/restaurants/sanare-restaurant" target="_blank" class="btn btn-large btn-gold">BOOK VIA DINEPLAN</a>
+          <div class="booking-note"><i class="fas fa-phone-alt gold"></i> 071 341 7982</div>
+          <div class="booking-address"><i class="fas fa-map-marker-alt gold"></i> 93 Linksfield Rd, Dowerglen, Edenvale, 1612</div>
+          <div class="booking-hours"><i class="fas fa-clock gold"></i> Daily 10am – 8:30pm</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience">
+      <div class="container experience-grid">
+        <div class="experience-text">
+          <h2>An <span class="gold">Unforgettable</span> Ambiance</h2>
+          <p>Soft lighting, intimate tables, and a symphony of flavors — every detail curated for the discerning guest. Our dining room whispers elegance, where black and gold intertwine to create a setting as memorable as the cuisine.</p>
+          <a href="about.html" class="btn btn-outline">DISCOVER MORE</a>
+        </div>
+        <div class="experience-image">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop" alt="Restaurant interior" class="exp-img">
+          <div class="gold-overlay"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-col"><h4>SANARE</h4><p>Crafting culinary bliss since 2025</p></div>
+      <div class="footer-col"><h4>ADDRESS</h4><p>93 Linksfield Rd<br>Dowerglen, Edenvale, 1612</p></div>
+      <div class="footer-col"><h4>HOURS</h4><p>Mon–Sun: 10am – 8:30pm</p></div>
+      <div class="footer-col"><h4>RESERVATIONS</h4><p>071 341 7982<br>reserve@sanare.com</p></div>
+    </div>
+    <div class="footer-bottom"><div class="container"><p>© 2025 Sanare Restaurant. All rights reserved.</p><div class="social"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-x-twitter"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a></div></div></div>
+  </footer>
+
+  <script>
+    // Simple hamburger menu - works on all devices
+    const hamburger = document.getElementById('hamburgerBtn');
+    const overlay = document.getElementById('mobileMenuOverlay');
+    const closeBtn = document.getElementById('closeMenuBtn');
+    const mobileLinks = document.querySelectorAll('.mobile-nav-links a');
+
+    function openMenu() {
+      overlay.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      overlay.style.display = 'none';
+      document.body.style.overflow = '';
+    }
+
+    hamburger.addEventListener('click', openMenu);
+    closeBtn.addEventListener('click', closeMenu);
+    mobileLinks.forEach(link => link.addEventListener('click', closeMenu));
+    overlay.addEventListener('click', function(e) {
+      if (e.target === overlay) closeMenu();
+    });
+  </script>
+</body>
+</html>
